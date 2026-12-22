@@ -6,7 +6,7 @@ notes = []
 
 @app.route("/")
 def home():
-    return jsonify(message="Hello from my DevOps project!", version="2.0")
+    return jsonify(message="Hello from my DevOps project!", version="3.0")
 
 
 @app.route("/health")
